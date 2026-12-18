@@ -1,0 +1,143 @@
+{
+ "selections": [
+  {
+   "n": 1,
+   "date": "2026-09-21",
+   "title": "Cinq épisodes pour <em>lâcher l’écran.</em>",
+   "plain": "Cinq épisodes pour lâcher l’écran",
+   "lead": "La Minerve, le chlordécone, une étable, des tatouages, Médée."
+  }
+ ],
+ "episodes": [
+  {
+   "id": "s01-sous-marin",
+   "t": "Le sous-marin disparu",
+   "s": "Transfert · Slate.fr",
+   "d": "2026-09-17",
+   "c": "Récit vrai",
+   "m": 47,
+   "a": "https://audio.audiomeans.fr/file/PcNCvtcnHj/bde02ad3-7d72-477f-9381-53ada07f8174.mp3?_=1790087500",
+   "u": "https://podcasts.audiomeans.fr/transfert-f02d124c/le-sous-marin-disparu-53ada07f8174",
+   "w": 1,
+   "k": 1,
+   "h": "Son père a disparu avec La Minerve en 1968. Hervé avait 5 ans. Il n’a jamais arrêté de chercher.",
+   "i": "img/s01-02.jpg"
+  },
+  {
+   "id": "s01-chlordecone",
+   "t": "Chlordécone, le paradis empoisonné",
+   "s": "Un podcast à soi · ARTE Radio",
+   "d": "2026-09-17",
+   "c": "Documentaire",
+   "m": 48,
+   "a": "https://flex2.acast.com/s/un-podcast-a-soi/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/UPAS69_Chlordecone_hq.mp3",
+   "u": "https://podcasts.apple.com/fr/podcast/chlord%C3%A9cone-le-paradis-empoisonn%C3%A9/id1294224809?i=1000790323758",
+   "w": 1,
+   "k": 1,
+   "h": "Un pesticide, des îles contaminées pour des siècles. Anatomie d’un scandale d’État.",
+   "i": "img/s01-03.jpg"
+  },
+  {
+   "id": "s01-partie-de-moi",
+   "t": "Toute une partie de moi",
+   "s": "Transfert · Slate.fr",
+   "d": "2026-04-23",
+   "c": "Récit vrai",
+   "m": 44,
+   "a": "https://audio.audiomeans.fr/file/PcNCvtcnHj/f64f0565-1a41-4122-a6b2-c3cfe6cff458.mp3?_=1785342756",
+   "u": "https://podcasts.apple.com/fr/podcast/toute-une-partie-de-moi/id1567870398?i=1000763176640",
+   "w": 1,
+   "k": 1,
+   "h": "Un éleveur, ses vaches, et un virus invisible qui entre dans l’étable.",
+   "i": "img/s01-04.jpg"
+  },
+  {
+   "id": "s01-tatouages",
+   "t": "Des tatouages particuliers",
+   "s": "Les Pieds sur terre · France Culture",
+   "d": "2026-09-16",
+   "c": "Récit vrai",
+   "m": 32,
+   "a": "",
+   "u": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre",
+   "w": 1,
+   "k": 1,
+   "h": "Trois tatouages qu’il a fallu effacer. Ce qu’on inscrit des autres sur sa peau.",
+   "i": "img/s01-05.jpg"
+  },
+  {
+   "id": "s01-medee",
+   "t": "Pourquoi sommes-nous sidérés par Médée ?",
+   "s": "Le Pourquoi du comment : philo · France Culture",
+   "d": "2026-09-08",
+   "c": "Philosophie",
+   "m": 3,
+   "a": "",
+   "u": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo",
+   "w": 1,
+   "k": 1,
+   "h": "Elle tue ses enfants pour se venger. Pourquoi ne peut-on pas la réduire à la folie ?",
+   "i": "img/s01-06.jpg"
+  },
+  {
+   "id": "s01-longueville",
+   "t": "Les cassettes du docteur Longueville",
+   "s": "Profils · ARTE Radio",
+   "d": "2026-05-27",
+   "c": "Documentaire",
+   "m": 26,
+   "a": "https://flex2.acast.com/s/profils/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/27Docteur_Longueville_hq_fr.mp3",
+   "u": "https://podcasts.apple.com/fr/podcast/les-cassettes-du-docteur-longueville/id1093080425?i=1000769761569",
+   "w": 1,
+   "k": 0
+  },
+  {
+   "id": "s01-polytechnique-4",
+   "t": "Projet Polytechnique : Faire face. La faute au web ? (4/6)",
+   "s": "Profils · ARTE Radio",
+   "d": "2026-07-30",
+   "c": "Documentaire",
+   "m": 20,
+   "a": "https://flex2.acast.com/s/profils/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/POLY-EP04_hq_fr.mp3",
+   "u": "https://podcasts.apple.com/fr/podcast/projet-polytechnique-faire-face-la-faute-au-web-4-6/id1093080425?i=1000779047778",
+   "w": 1,
+   "k": 0
+  },
+  {
+   "id": "s01-combat",
+   "t": "Le combat, au nom des femmes",
+   "s": "Transfert · Slate.fr",
+   "d": "2026-06-25",
+   "c": "Récit vrai",
+   "m": 32,
+   "a": "https://audio.audiomeans.fr/file/PcNCvtcnHj/b323ac54-0a76-4f59-9a22-ad12bc7ba624.mp3?_=1785395366",
+   "u": "https://podcasts.apple.com/fr/podcast/le-combat-au-nom-des-femmes/id1567870398?i=1000774127526",
+   "w": 1,
+   "k": 0
+  },
+  {
+   "id": "s01-murs-marseille",
+   "t": "Sur les murs de Marseille",
+   "s": "Transfert · Slate.fr",
+   "d": "2026-05-14",
+   "c": "Récit vrai",
+   "m": 35,
+   "a": "https://audio.audiomeans.fr/file/PcNCvtcnHj/48633eed-c2a3-4f16-9026-ccced97d2f54.mp3?_=1785396249",
+   "u": "https://podcasts.apple.com/fr/podcast/sur-les-murs-de-marseille/id1567870398?i=1000767679114",
+   "w": 1,
+   "k": 0
+  },
+  {
+   "id": "s01-winshluss-2",
+   "t": "Winshluss (2/3) : Pinocchio sans mentir",
+   "s": "Bookmakers · ARTE Radio",
+   "d": "2026-06-10",
+   "c": "Art & littérature",
+   "m": 49,
+   "a": "https://flex2.acast.com/s/bookmakers/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/Bookmakers_Winshluss_2_hq_fr.mp3",
+   "u": "https://podcasts.apple.com/fr/podcast/winshluss-2-3-pinocchio-sans-mentir/id1503326052?i=1000771982236",
+   "w": 1,
+   "k": 0
+  }
+ ]
+}

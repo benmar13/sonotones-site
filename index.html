@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sonotones · des podcasts pour lâcher l’écran</title>
+<meta name="description" content="Chaque lundi, une sélection de podcasts francophones : récits vrais, documentaires, nature, philo, littérature. Tous les épisodes à écouter en ligne.">
+<meta property="og:title" content="Sonotones · des podcasts pour lâcher l’écran">
+<meta property="og:description" content="Chaque lundi, une sélection de podcasts francophones à écouter en ligne.">
+<meta property="og:image" content="https://sonotones.com/img/og.jpg">
+<meta property="og:url" content="https://sonotones.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%2326221C%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Georgia%22 font-style=%22italic%22 font-size=%2220%22 fill=%22%23C9824F%22 text-anchor=%22middle%22%3Es%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#EAE1CF,#1d1a15);--ink:light-dark(#2A251E,#EDE4D3);--mut:light-dark(#6b5f4f,#b5a993);--dk:#26221C;--dki:#EDE4D3;--acc:light-dark(#A4532E,#D9915D);--card:light-dark(#F3EBDD,#262119)}
+:root{--line:light-dark(#cfc1a7,#3a342b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Fraunces,Georgia,serif;overflow-x:clip;padding-bottom:96px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+a{color:inherit}
+.mono{font-family:"DM Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.02em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+h1,h2,h3{font-weight:300;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(32px,4vw,46px)}
+em{font-style:italic}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+nav{position:sticky;top:0;z-index:5;background:var(--dk);color:var(--dki)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:60px}
+nav .logo{font-size:22px;text-decoration:none;margin-right:auto}
+nav .logo em{color:#D9915D}
+nav a.l{text-decoration:none;opacity:.8}nav a.l:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid currentColor;background:none;color:inherit;text-decoration:none;font-family:"DM Mono",monospace;font-size:14px}
+.btn.fill{background:#C9824F;border-color:#C9824F;color:#1a140e}
+@media(max-width:700px){nav a.l{display:none}}
+
+.hero{position:relative;color:#F3EBDD;background:#1a140e url(img/hero.jpg) center 30%/cover;min-height:min(78vh,640px);display:flex;align-items:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,20,14,.05) 20%,rgba(26,20,14,.85))}
+.hero .wrap{position:relative;padding-block:56px;width:100%}
+.hero p{max-width:34em;font-size:19px;margin:18px 0 28px;opacity:.92}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+
+section{padding:72px 0}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:32px}
+.head p{margin:8px 0 0;color:var(--mut);max-width:36em}
+
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:18px}
+.pick{background:var(--card);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.pick .im{aspect-ratio:16/10;background:#3a342b center/cover;position:relative}
+.pick .im .play{position:absolute;right:12px;bottom:12px}
+.pick .b{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pick h3{font-size:22px}
+.pick .h{font-size:15px;color:var(--mut);margin:0}
+.cat{color:var(--acc)}
+.play{width:48px;height:48px;border-radius:50%;border:0;background:#C9824F;color:#1a140e;display:grid;place-items:center;flex:none}
+.play svg{width:18px;height:18px}
+.play.on{background:var(--dki);}
+
+.pl{background:var(--dk);color:var(--dki)}
+.pl .head p{color:#b5a993}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #4a4237;background:none;color:var(--dki);font-family:"DM Mono",monospace;font-size:13px}
+.chip[aria-pressed=true]{background:var(--dki);color:var(--dk)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}
+.tools input{font:16px "DM Mono",monospace;min-height:44px;padding:0 14px;border-radius:4px;border:1px solid #4a4237;background:#1d1a15;color:var(--dki);flex:1 1 220px}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 0;border-top:1px solid #3a342b}
+.list li.cur .t{color:#D9915D}
+.list .t{font-size:19px;line-height:1.25}
+.list .s{color:#b5a993;margin-top:2px}
+.list .r{text-align:right;color:#b5a993}
+.list .play{background:none;border:1px solid #5a5044;color:var(--dki)}
+.list .play.on{background:#C9824F;border-color:#C9824F;color:#1a140e}
+.heart{color:#D9915D}
+@media(max-width:560px){.list .r{display:none}.list li{grid-template-columns:48px minmax(0,1fr)}}
+
+.arch{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:20px}
+.wk{border-top:2px solid var(--ink);padding-top:14px}
+.wk h3{font-size:26px;margin:6px 0}
+.wk p{margin:0;color:var(--mut)}
+.wk.next{border-top-style:dashed;opacity:.75}
+
+.nl{background:#C9824F;color:#1a140e}
+.nl .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.nl form{display:flex;flex-wrap:wrap;gap:10px}
+.nl input{flex:1 1 220px;font:16px "DM Mono",monospace;min-height:48px;padding:0 16px;border-radius:999px;border:1px solid #1a140e;background:#F3EBDD;color:#1a140e}
+.nl .btn{background:#1a140e;color:#F3EBDD;border-color:#1a140e;min-height:48px}
+.nl small{display:block;margin-top:10px}
+.club{margin-top:28px;padding-top:18px;border-top:1px solid rgba(26,20,14,.35)}
+@media(max-width:760px){.nl .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--dk);color:#b5a993;padding:40px 0 48px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer p{margin:0;max-width:40em;font-size:15px}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#1a140e;color:var(--dki);border-top:1px solid #3a342b}
+.bar .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;height:84px}
+.bar .ctl{display:flex;gap:8px;align-items:center}
+.bar .sk{width:40px;height:40px;border-radius:50%;border:0;background:none;color:var(--dki);display:grid;place-items:center}
+.bar .sk svg{width:18px}
+.bar .now{font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prog{height:4px;background:#3a342b;border-radius:2px;margin-top:8px;cursor:pointer}
+.prog i{display:block;height:100%;width:0;background:#C9824F;border-radius:2px}
+.bar .tm{color:#b5a993}
+a.play{text-decoration:none}.src{color:var(--mut);margin-top:auto;padding-top:6px}.list .t a{text-decoration:none}.list .t a:hover{text-decoration:underline}a.wk{color:inherit}a.wk:hover h3{text-decoration:underline}
+.note{color:var(--mut);margin-top:24px}
+@media(max-width:560px){.bar .tm{display:none}.bar .wrap{grid-template-columns:auto minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#top">Sono<em>tones</em></a>
+<a class="l mono" href="#selection">Sélection</a>
+<a class="l mono" href="#playlist">Playlist</a>
+<a class="l mono" href="#archives">Archives</a>
+<a class="btn fill" href="#lettre">S’abonner</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="mono">Chaque lundi · podcasts francophones</div>
+<h1 style="margin-top:12px">Des podcasts<br>pour <em>lâcher l’écran.</em></h1>
+<p>Récits vrais, documentaires, nature, philo, littérature. Vingt épisodes choisis à l’oreille chaque semaine, à écouter ici, sans appli.</p>
+<div class="row"><button class="btn fill" id="go">▶ Lancer la playlist</button><a class="btn" href="#selection">Voir la sélection</a></div>
+</div></header>
+
+<section id="selection"><div class="wrap">
+<div class="head"><div><div class="mono cat" id="sl"></div><h2 style="margin-top:10px" id="st"></h2></div>
+<a class="btn" href="#playlist">Toute la playlist</a></div>
+<div class="picks" id="picks"></div>
+</div></section>
+
+<section class="pl" id="playlist"><div class="wrap">
+<div class="head"><div><h2>La playlist</h2><p>Tous les épisodes recommandés depuis le début, du plus récent au plus ancien. Elle s’allonge chaque lundi.</p></div></div>
+<div class="tools"><input id="q" type="search" placeholder="Chercher un titre, une émission…" aria-label="Chercher"></div>
+<div class="chips" id="chips"></div>
+<ul class="list" id="list"></ul>
+</div></section>
+
+<section id="archives"><div class="wrap">
+<div class="head"><div><h2>Archives des sélections</h2><p>Une page par semaine, avec les coups de cœur et la liste complète.</p></div></div>
+<div class="arch" id="arch"></div>
+</div></section>
+
+<section class="nl" id="lettre"><div class="wrap">
+<div><h2>La lettre du <em>mardi</em></h2><p style="margin:14px 0 0">Les cinq coups de cœur racontés, et quinze épisodes en une ligne. Gratuit, chaque mardi à 7h, dès le 5 janvier.</p>
+<div class="club"><div class="mono">Bientôt</div><p style="margin:6px 0 0">Le Club Sonotones : des sélections thématiques et des entretiens, pour celles et ceux qui veulent aller plus loin.</p></div></div>
+<div><a class="btn" href="https://sonotones.beehiiv.com/subscribe" style="background:#1a140e;color:#F3EBDD;border-color:#1a140e;min-height:52px;font-size:15px">Je m’abonne à la lettre →</a><small class="mono">Gratuit. Désabonnement en un clic.</small></div>
+</div></section>
+
+<footer><div class="wrap">
+<div><div style="font-size:22px;color:var(--dki)">Sono<em style="color:#D9915D">tones</em></div><p class="mono" style="margin-top:8px"><a href="https://www.instagram.com/sono.tones/">Instagram @sono.tones</a></p></div>
+<p>Les épisodes sont lus depuis les fichiers publiés par leurs diffuseurs (Radio France, ARTE Radio, Slate…). Tous droits à leurs autrices et auteurs : chaque titre renvoie vers sa page d’origine.</p>
+</div></footer>
+
+<div class="bar" role="region" aria-label="Lecteur"><div class="wrap">
+<div class="ctl"><button class="sk" id="pv" aria-label="Précédent"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button><button class="play" id="pp" aria-label="Lecture"></button><button class="sk" id="nx" aria-label="Suivant"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button></div>
+<div><div class="now" id="now">Choisis un épisode</div><div class="prog" id="pg"><i id="pb"></i></div></div>
+<div class="tm mono" id="tm">0:00</div>
+</div></div>
+<audio id="au" preload="none"></audio>
+
+<script>
+{
+const PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',OUT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fd=(d,o)=>new Date(d+'T12:00').toLocaleDateString('fr-FR',o||{day:'numeric',month:'short',year:'numeric'});
+const nn=n=>String(n).padStart(2,'0');
+const $=id=>document.getElementById(id),au=$('au');
+let E=[],S=[],cat='Tous',q='',cur=-1,on=false,sel=null;
+
+fetch('data/sonotones.json',{cache:'no-cache'}).then(r=>r.json()).then(D=>{
+  S=D.selections.sort((a,b)=>b.n-a.n);
+  E=D.episodes.map(e=>({...e,sd:(S.find(x=>x.n==e.w)||{}).date||e.d}));
+  E.sort((a,b)=>b.w-a.w||b.k-a.k);
+  E.forEach((e,i)=>e.n=i);
+  const cats=['Tous',...new Set(E.map(e=>e.c))];
+  $('chips').innerHTML=cats.map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c==cat}">${esc(c)}</button>`).join('');
+  route();list();
+});
+
+function route(){
+  const m=location.hash.match(/^#s(\d+)$/);
+  sel=S.find(x=>m&&x.n==+m[1])||S[0];
+  if(!sel)return;
+  $('sl').textContent=`Sélection n°${nn(sel.n)} · semaine du ${fd(sel.date,{day:'numeric',month:'long',year:'numeric'})}`;
+  $('st').innerHTML=sel.title;
+  picks();
+  const next=new Date();next.setDate(next.getDate()+((8-next.getDay())%7||7));
+  $('arch').innerHTML=S.map(s=>`<a class="wk" href="#s${nn(s.n)}" style="text-decoration:none"><div class="mono cat">n°${nn(s.n)} · ${fd(s.date)}</div><h3>${esc(s.plain)}</h3><p>${esc(s.lead)}</p></a>`).join('')+`<div class="wk next"><div class="mono">Prochaine · lundi ${fd(next.toLocaleDateString('sv'),{day:'numeric',month:'long'})}</div><h3>La sélection suivante</h3><p>Elle s’ajoutera ici et dans la playlist.</p></div>`;
+  if(m)$('selection').scrollIntoView();
+}
+function picks(){
+  $('picks').innerHTML=E.filter(e=>e.k&&e.w==sel.n).map(e=>`<article class="pick"><div class="im" style="background-image:url('${esc(e.i)}')">${btn(e)}</div><div class="b"><div class="mono cat">${esc(e.c)}</div><h3>${esc(e.t)}</h3><div class="mono" style="color:var(--mut)">${esc(e.s)}${e.m?' · '+e.m+' min':''}</div><p class="h">${esc(e.h)}</p><a class="mono src" href="${esc(e.u)}" target="_blank" rel="noopener">Page de l’épisode</a></div></article>`).join('');
+}
+function btn(e,cls=''){
+  if(!e.a)return `<a class="play ${cls}" href="${esc(e.u)}" target="_blank" rel="noopener" title="Écouter chez le diffuseur" aria-label="Écouter ${esc(e.t)} chez le diffuseur">${OUT}</a>`;
+  const m=e.n==cur&&on;
+  return `<button class="play ${cls} ${m?'on':''}" data-n="${e.n}" aria-label="${m?'Pause':'Écouter'} ${esc(e.t)}">${m?PAUSE:PLAY}</button>`;
+}
+function list(){
+  const v=E.filter(e=>(cat=='Tous'||e.c==cat)&&(e.t+' '+e.s).toLowerCase().includes(q));
+  $('list').innerHTML=v.map(e=>`<li class="${e.n==cur?'cur':''}">${btn(e)}<div><div class="t">${e.k?'<span class="heart" title="Coup de cœur">♥ </span>':''}<a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a></div><div class="s mono">${esc(e.s)}${e.a?'':' · à écouter chez le diffuseur'}</div></div><div class="r mono">${esc(e.c)}<br>n°${nn(e.w)}${e.m?' · '+e.m+' min':''}</div></li>`).join('')||'<li><span></span><div class="s mono">Aucun épisode.</div></li>';
+}
+function paint(){
+  list();if(sel)picks();
+  $('pp').innerHTML=on?PAUSE:PLAY;$('pp').setAttribute('aria-label',on?'Pause':'Lecture');
+  $('now').textContent=cur<0?'Choisis un épisode':E[cur].t+' · '+E[cur].s;
+}
+const mm=s=>{s=Math.floor(s||0);const h=Math.floor(s/3600);return (h?h+':'+String(Math.floor(s%3600/60)).padStart(2,'0'):Math.floor(s/60))+':'+String(s%60).padStart(2,'0')};
+function prog(){const d=au.duration||0;$('pb').style.width=(d?au.currentTime/d*100:0)+'%';$('tm').textContent=mm(au.currentTime)+(d?' / '+mm(d):'')}
+const playable=E2=>E2.filter(e=>e.a);
+function pick(n){
+  const e=E[n];if(!e||!e.a)return;
+  if(n==cur){on=!on;on?au.play().catch(()=>{on=false;paint()}):au.pause()}
+  else{cur=n;au.src=e.a;on=true;au.play().catch(()=>{on=false;paint()});
+    if('mediaSession' in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:e.t,artist:e.s,album:'Sonotones',artwork:[{src:'img/og.jpg',sizes:'1200x630',type:'image/jpeg'}]});}
+  paint();prog();
+}
+function step(d){
+  const p=playable(E);if(!p.length)return;
+  const i=p.findIndex(e=>e.n==cur);
+  if(i<0)return pick(p[0].n);
+  pick(p[(i+d+p.length)%p.length].n);
+}
+document.addEventListener('click',ev=>{
+  const b=ev.target.closest('button[data-n]');if(b){pick(+b.dataset.n);return}
+  const c=ev.target.closest('[data-c]');if(c){cat=c.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x==c));list()}
+});
+$('q').addEventListener('input',e=>{q=e.target.value.toLowerCase();list()});
+$('pp').onclick=()=>cur<0?step(0):pick(cur);
+$('go').onclick=()=>{cur<0?step(0):pick(cur)};
+$('nx').onclick=()=>step(1);
+$('pv').onclick=()=>step(-1);
+au.addEventListener('timeupdate',prog);
+au.addEventListener('ended',()=>step(1));
+au.addEventListener('pause',()=>{if(on&&!au.ended){on=false;paint()}});
+au.addEventListener('play',()=>{if(!on){on=true;paint()}});
+if('mediaSession' in navigator){navigator.mediaSession.setActionHandler('nexttrack',()=>step(1));navigator.mediaSession.setActionHandler('previoustrack',()=>step(-1))}
+$('pg').onclick=ev=>{const r=$('pg').getBoundingClientRect();if(au.duration)au.currentTime=(ev.clientX-r.left)/r.width*au.duration};
+addEventListener('hashchange',route);$('pp').innerHTML=PLAY;
+}
+</script>
+</body>
+</html>
