@@ -52,6 +52,7 @@ section{padding:72px 0}
 .pick{background:var(--card);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
 .pick .im{aspect-ratio:16/10;background:#3a342b center/cover;position:relative}
 .pick .im .play{position:absolute;right:12px;bottom:12px}
+.pick .noimg{display:flex;align-items:flex-start;padding:16px}.pick .noimg span{font-style:italic;font-size:22px;color:#F3EBDD;line-height:1}
 .pick .b{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
 .pick h3{font-size:22px}
 .pick .h{font-size:15px;color:var(--mut);margin:0}
@@ -170,6 +171,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fd=(d,o)=>new Date(d+'T12:00').toLocaleDateString('fr-FR',o||{day:'numeric',month:'short',year:'numeric'});
 const nn=n=>String(n).padStart(2,'0');
 const $=id=>document.getElementById(id),au=$('au');
+const G={'Nature':'linear-gradient(160deg,#4f5a3a,#8a8f5c)','Récit vrai':'linear-gradient(160deg,#6E3B22,#C9824F)','Documentaire':'linear-gradient(160deg,#2f2a24,#7a5b3e)','Philosophie':'linear-gradient(160deg,#3d3a4a,#8a7a6a)','Art & littérature':'linear-gradient(160deg,#7a3b2e,#D9A06a)'};
 let E=[],S=[],cat='Tous',q='',cur=-1,on=false,sel=null;
 
 fetch('data/sonotones.json',{cache:'no-cache'}).then(r=>r.json()).then(D=>{
@@ -194,7 +196,7 @@ function route(){
   if(m)$('selection').scrollIntoView();
 }
 function picks(){
-  $('picks').innerHTML=E.filter(e=>e.k&&e.w==sel.n).map(e=>`<article class="pick"><div class="im" style="background-image:url('${esc(e.i)}')">${btn(e)}</div><div class="b"><div class="mono cat">${esc(e.c)}</div><h3>${esc(e.t)}</h3><div class="mono" style="color:var(--mut)">${esc(e.s)}${e.m?' · '+e.m+' min':''}</div><p class="h">${esc(e.h)}</p><a class="mono src" href="${esc(e.u)}" target="_blank" rel="noopener">Page de l’épisode</a></div></article>`).join('');
+  $('picks').innerHTML=E.filter(e=>e.k&&e.w==sel.n).map(e=>`<article class="pick"><div class="im${e.i?'':' noimg'}" style="${e.i?`background-image:url('${esc(e.i)}')`:'background:'+(G[e.c]||G['Récit vrai'])}">${e.i?'':`<span>${esc(e.c)}</span>`}${btn(e)}</div><div class="b"><div class="mono cat">${esc(e.c)}</div><h3>${esc(e.t)}</h3><div class="mono" style="color:var(--mut)">${esc(e.s)}${e.m?' · '+e.m+' min':''}</div><p class="h">${esc(e.h)}</p><a class="mono src" href="${esc(e.u)}" target="_blank" rel="noopener">Page de l’épisode</a></div></article>`).join('');
 }
 function btn(e,cls=''){
   if(!e.a)return `<a class="play ${cls}" href="${esc(e.u)}" target="_blank" rel="noopener" title="Écouter chez le diffuseur" aria-label="Écouter ${esc(e.t)} chez le diffuseur">${OUT}</a>`;
@@ -236,6 +238,7 @@ $('go').onclick=()=>{cur<0?step(0):pick(cur)};
 $('nx').onclick=()=>step(1);
 $('pv').onclick=()=>step(-1);
 au.addEventListener('timeupdate',prog);
+au.addEventListener('error',()=>{if(cur<0||!au.getAttribute('src'))return;const e=E[cur];on=false;paint();$('now').innerHTML='Lecture impossible ici · <a href="'+esc(e.u)+'" target="_blank" rel="noopener">écouter chez le diffuseur</a>'});
 au.addEventListener('ended',()=>step(1));
 au.addEventListener('pause',()=>{if(on&&!au.ended){on=false;paint()}});
 au.addEventListener('play',()=>{if(!on){on=true;paint()}});
